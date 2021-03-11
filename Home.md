@@ -10,5 +10,6 @@ _Em toda a minha infância sempre tive contato com tecnologia, uma característi
  
 ### **Nicolas Silva Miranda - 32080808**
 
+_A área de TI começou a se fazer presente na minha vida a partir de quando eu entendi com o que meu pai trabalhava, mas o interesse começou com a influência de amigos que me mostraram áreas do Ti, o que me chamou atenção por já gostar bastante da área tecnológica devido aos games._
 
 ***

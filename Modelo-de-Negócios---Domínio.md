@@ -1,0 +1,1 @@
+![Modelo de Negócio](https://github.com/IsaacHuhnke-project/FastService/blob/114771a0039ffe95eec7a98b2794e34fbbdb6417/Diagrama%20de%20Classe%20Marido%20Aluguel.png)

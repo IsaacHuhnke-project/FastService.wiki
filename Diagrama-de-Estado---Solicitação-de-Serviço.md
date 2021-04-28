@@ -1,0 +1,1 @@
+![Diagrama de Estado - Solicitação de Serviço](https://github.com/IsaacHuhnke-project/FastService/blob/0ed138c8e49abba16f4360cb75cf63956c1fda92/EstadoNavegacaoSolicitacao.png)

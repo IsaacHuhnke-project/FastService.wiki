@@ -1,1 +1,1 @@
-[Telas](https://xd.adobe.com/view/95c14155-e123-4d12-8ade-124e141c424c-c092/?fullscreen)
+[Wireframes do projeto Marido de Aluguel](https://xd.adobe.com/view/95c14155-e123-4d12-8ade-124e141c424c-c092/?fullscreen)

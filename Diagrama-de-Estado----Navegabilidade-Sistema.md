@@ -1,0 +1,1 @@
+![Navegação de Telas](https://github.com/IsaacHuhnke-project/FastService/blob/edcd08a9526ada83a06e7ca264ebc8df17eb8f56/EstadoNavegacaoTelas.png)

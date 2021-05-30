@@ -1,0 +1,1 @@
+![Diagrama de Classe](https://github.com/IsaacHuhnke-project/FastService/blob/7792f5cf915acaef57ab26354c13099e2c2bf91d/ClassMaridoAluguel.png)
